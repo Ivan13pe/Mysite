@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>B&S AGENCY DOO</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #3d2b1f; /* tamno braon */
+        color: #f5e9dd; /* svetlo braon/bež za tekst */
+        font-size: 20px;
+    }
+
+    section {
+        padding: 80px 10%;
+    }
+
+    h1, h2, h3 {
+        margin-bottom: 25px;
+        color: #f5e9dd;
+        font-weight: 700;
+    }
+
+    p {
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    /* Glavni ekran */
+    .hero {
+        height: 100vh;
+        background: url('https://plus.unsplash.com/premium_photo-1683120751955-3d7c14887ac8?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') 
+                    no-repeat center center/cover;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 10%;
+    }
+
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(40, 25, 15, 0.6); /* zatamnjenje */
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+    }
+
+    .hero button {
+        padding: 15px 35px;
+        font-size: 20px;
+        border: none;
+        cursor: pointer;
+        background: #5c3b24;
+        color: #f5e9dd;
+        margin-top: 20px;
+        transition: 0.3s;
+    }
+
+    .hero button:hover {
+        background: #795634;
+    }
+
+    /* Servisi */
+    .services-grid,
+    .advantages-grid,
+    .process-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+    }
+
+    .contact-section {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .contact-text {
+        max-width: 50%;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        width: 40%;
+    }
+
+    input, textarea {
+        padding: 15px;
+        margin-bottom: 20px;
+        font-size: 18px;
+        border: none;
+        background: #5a3a29;
+        color: #f5e9dd;
+    }
+
+    input::placeholder, textarea::placeholder {
+        color: #e0d2c2;
+    }
+
+    textarea {
+        height: 150px;
+        resize: none;
+    }
+
+    button.submit {
+        padding: 15px;
+        background: #7a5639;
+        color: #fff;
+        font-size: 20px;
+        border: none;
+        cursor: pointer;
+    }
+
+    button.submit:hover {
+        background: #8a6647;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- 1. GLAVNI EKRAN -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>B&S AGENCY DOO</h1>
+        <p>
+            Mi smo kreativna i strateška agencija specijalizovana za advertising, marketing, SEO i brend konsalting. 
+            Naš tim prati savremene trendove i pretvara ih u konkretne rezultate koji jačaju prepoznatljivost i prodaju vašeg brenda.
+        </p>
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">КОНТАКТЫ</button>
+    </div>
+</section>
+
+<!-- 2. PRO NAS -->
+<section id="about">
+    <h2>Ko smo mi – Naša priča i naš pravac</h2>
+    <p>
+        B&S AGENCY DOO je kompanija koja okuplja stručnjake iz oblasti digitalnog marketinga i brend strategije 
+        sa ciljem da kompanijama pruži jasne, merljive i održive rezultate. 
+        Fokusirani smo na izgradnju snažnog identiteta koji se ističe u konkurenciji i ostaje u svesti publike. 
+        Naš pristup kombinuje kreativnost, analitiku i strategiju kako bismo pretvorili ideje u efikasne kampanje. 
+        Svaki projekat prilagođavamo potrebama klijenta i specifičnostima tržišta. 
+        Naša misija je da vaš brend učinimo vidljivijim, snažnijim i profitabilnijim.
+    </p>
+</section>
+
+<!-- 3. SERVISI -->
+<section id="services">
+    <h2>Šta radimo – Naše ključne usluge</h2>
+
+    <div class="services-grid">
+
+        <div>
+            <h3>Digital Advertising</h3>
+            <p>
+                Kreiramo ciljane kampanje koje dopiru do pravih ljudi u pravom trenutku. 
+                Naš pristup uključuje detaljnu analizu tržišta i ponašanja korisnika. 
+                Rezultat su optimizovane kampanje koje donose merljive konverzije.
+            </p>
+        </div>
+
+        <div>
+            <h3>SEO Optimizacija</h3>
+            <p>
+                Pomažemo vašem sajtu da postigne višu vidljivost na pretraživačima kroz tehnički SEO, optimizaciju sadržaja i strategiju linkova. 
+                Cilj nam je dugoročno stabilno pozicioniranje bez gubitka kvaliteta. 
+                Sve aktivnosti su zasnovane na realnim podacima i analitici.
+            </p>
+        </div>
+
+        <div>
+            <h3>Brend Konsalting</h3>
+            <p>
+                Gradimo identitet brenda koji jasno komunicira vrednosti i osobnost vaše kompanije. 
+                Pomažemo u definisanju vizuelnog stila, poruke i tržišnog pozicioniranja. 
+                Naš cilj je da vaš brend bude prepoznatljiv, dosledan i relevantan.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 4. PREDNOSTI -->
+<section id="advantages">
+    <h2>Zašto raditi sa nama – Naše prednosti</h2>
+
+    <div class="advantages-grid">
+
+        <div>
+            <h3>Pristup zasnovan na podacima</h3>
+            <p>
+                Svaku strategiju gradimo na analizi stvarnih podataka i ponašanja korisnika, što omogućava precizne i pouzdane rezultate.
+            </p>
+        </div>
+
+        <div>
+            <h3>Individualna strategija za svaki brend</h3>
+            <p>
+                Verujemo da nema univerzalnih rešenja – svaki projekat prilagođavamo potrebama klijenta i specifičnostima tržišta.
+            </p>
+        </div>
+
+        <div>
+            <h3>Kreativnost koja se pretvara u profit</h3>
+            <p>
+                Naš kreativni pristup nije samo lep vizuelni deo – fokusiran je na povećanje prodaje i izgradnju snažnog brenda.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 5. PROCES -->
+<section id="process">
+    <h2>Kako radimo – Naš proces saradnje</h2>
+
+    <div class="process-grid">
+
+        <div>
+            <h3>1. Analiza i Strategija</h3>
+            <p>
+                Detaljno istražujemo vašu industriju, konkurenciju i ciljne korisnike kako bismo formirali jasnu i efektivnu strategiju.
+            </p>
+        </div>
+
+        <div>
+            <h3>2. Implementacija i Optimizacija</h3>
+            <p>
+                Sprovodimo planirane aktivnosti, pratimo performanse i kontinuirano optimizujemo kako bismo postigli najbolje rezultate.
+            </p>
+        </div>
+
+        <div>
+            <h3>3. Izveštavanje i Razvoj</h3>
+            <p>
+                Pripremamo transparentne izveštaje, predstavljamo rezultate i predlažemo dalji razvoj za još bolju dugoročnu efikasnost.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 6. KONTAKTI -->
+<section id="contact" class="contact-section">
+    <div class="contact-text">
+        <h2>Budimo u kontaktu – Pišite nam</h2>
+        <p>
+            Ako želite da unapredite svoju vidljivost, privučete nove klijente i izgradite snažan brend, kontaktirajte nas putem mejla. 
+            Naš tim će vam odgovoriti brzo i ponuditi konkretna rešenja usklađena sa vašim ciljevima.
+        </p>
+        <p>
+            Email: <strong>contact@bsagency.pro</strong><br>
+            Adresa: <strong>Studentski Trg 4, Beograd 105103, PAK 105103</strong>
+        </p>
+    </div>
+
+    <form>
+        <input type="text" placeholder="Vaše ime" required />
+        <input type="email" placeholder="Vaš email" required />
+        <textarea placeholder="Vaša poruka" required></textarea>
+        <button class="submit">Pošalji</button>
+    </form>
+</section>
+
+</body>
+</html>
